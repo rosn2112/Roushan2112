@@ -1,0 +1,3 @@
+## 2025-12-22 - Accessibility Retrofit for Legacy JS Sites
+**Learning:** When retrofitting accessibility onto legacy sites with minified JS that relies on specific DOM structures (e.g. `div`s with click handlers), it's safer to augment the existing elements with ARIA roles (`role="button"`, `tabindex="0"`) rather than replacing them with semantic `<button>` tags which might break CSS/JS selectors.
+**Action:** Always include a small companion script (like `accessibility.js`) to map keyboard events (Enter/Space) to the existing `click` handlers when adding `role="button"` to non-semantic elements.
