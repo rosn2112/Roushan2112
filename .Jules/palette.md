@@ -1,0 +1,3 @@
+## 2024-05-23 - Accessibility Retrofit on Legacy Code
+**Learning:** Adding keyboard accessibility (Enter/Space/Escape) to non-semantic elements (`div`, `li`, `span`) in a legacy codebase requires manually adding `role="button"`, `tabindex="0"`, and event listeners. This is a common pattern when working with older static sites that use `onclick` extensively.
+**Action:** When encountering legacy sites with `onclick` on non-interactive elements, prioritize a centralized script to attach keyboard handlers (keydown for Enter/Space) based on `role="button"` or specific selectors, rather than refactoring the entire HTML structure which might break CSS.
