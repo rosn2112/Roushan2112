@@ -1,0 +1,3 @@
+## 2026-01-14 - Retrofitting Keyboard Accessibility to Legacy onClick Handlers
+**Learning:** Legacy projects often use semantic-less elements (like `div`, `span`, `li`) with inline `onclick` handlers, creating invisible barriers for keyboard users.
+**Action:** When retrofitting accessibility, avoid rewriting the entire event logic if possible. Instead, augment the HTML with `tabindex="0"` and `role="button"`, and add a global delegated event listener that maps `Enter`/`Space` keys to the element's existing `click()` method. This preserves the original business logic while enabling full keyboard support with minimal code churn.
