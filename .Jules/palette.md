@@ -1,0 +1,3 @@
+## 2026-01-15 - [Improving Keyboard Accessibility]
+**Learning:** Legacy `onclick` handlers on non-interactive elements (like `li`, `div`, `span`) create significant accessibility barriers. Retrofitting them with `role="button"`, `tabindex="0"`, and a global `keydown` listener is a clean, low-impact way to fix this without rewriting component logic or potentially breaking existing styles/scripts.
+**Action:** When encountering legacy interactive elements, prefer adding global delegation for keyboard events (Enter/Space) rather than attaching individual listeners, to keep the JS footprint small and avoid touching minified code or complex logic.
