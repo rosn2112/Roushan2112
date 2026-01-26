@@ -1,0 +1,3 @@
+## 2025-02-18 - Retrofitting Accessibility on Legacy Modals
+**Learning:** Retrofitting accessibility on legacy static sites (jQuery/plain JS) is most effectively done by progressively enhancing elements via JavaScript rather than rewriting HTML structure. Injecting focus styles and attributes (tabindex, role) via a central script allows for "micro-enhancements" without touching fragile minified logic or cluttering HTML with repetitive attributes.
+**Action:** When working with legacy codebases without a build system, bundle accessibility enhancements (focus trap, keyboard listeners, ARIA injection) into a single "accessibility" block or file that runs on DOMContentLoaded.
