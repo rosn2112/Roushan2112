@@ -2133,20 +2133,36 @@ html {
 }
 
 .news-feed ul li {
+  margin-bottom: 20px;
+  list-style: none;
+}
+
+.news-item-button {
   display: flex;
   align-items: center;
-  margin-bottom: 20px;
+  width: 100%;
   padding: 10px;
   background: rgba(255, 255, 255, 0.1);
   border-radius: 8px;
   transition: background 0.3s;
+  border: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  text-align: left;
 }
 
-.news-feed ul li:hover {
+.news-item-button:hover, .news-item-button:focus {
   background: rgba(255, 255, 255, 0.2);
+  outline: none;
 }
 
-.news-feed ul li img {
+.news-item-button:focus-visible {
+   outline: 2px solid #fff;
+   background: rgba(255, 255, 255, 0.2);
+}
+
+.news-feed ul li img, .news-item-button img {
   width: 70px;
   height: 70px;
   border-radius: 50%;
@@ -2229,6 +2245,9 @@ html {
   font-size: 1.5rem;
   color: #fff;
   cursor: pointer;
+  background: transparent;
+  border: none;
+  padding: 0;
 }
 
 @keyframes fadeIn {
